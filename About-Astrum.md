@@ -1,0 +1,1 @@
+Astral Astrum is a collection of standalone mods for VRChat, that avoid using obfuscated types as much as possible for future proofing.
