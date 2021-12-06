@@ -14,3 +14,9 @@ However, it does not come with a way to interact with it, you will need another 
 - Easy to use
 - Only works in desktop
 - Doesn't support all features
+
+## [`AstralUI.Wings`](https://github.com/Astrum-Project/AstralUI.Wings):
+- Easy to use
+- Works in VR
+- Incredibly slow
+- Doesn't support all features (even less than UIMGUI)
