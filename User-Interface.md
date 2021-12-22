@@ -3,7 +3,7 @@ Some mods, such as [`AstralClone`](https://github.com/Astrum-Project/AstralClone
 [`AstralCore.UI`](https://github.com/Astrum-Project/AstralCore.UI) is the facade for all UI adapters, and a required dependency for some mods.
 
 # UI Adapters
-If you made one and want it on the list, join the [matrix](https://matrix.to/#/#astral-astrum:matrix.org) and send a message
+If you made one and want it on the list, join the [matrix](https://matrix.to/#/#astral-astrum:matrix.org) and send a message (I don't know if you can make PRs on a wiki)
 
 ## [`AstralRCON`](https://github.com/Astrum-Project/AstralRCON): (Broken on UI1)
 - Lowest level interface, 
