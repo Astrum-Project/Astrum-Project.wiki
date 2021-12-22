@@ -1,10 +1,11 @@
-By default, mods will be on by default, or use MelonPreferences.
+Some mods, such as [`AstralClone`](https://github.com/Astrum-Project/AstralClone) are always active, others will need to be interacted with.
 
-If you add [`AstralCore`](https://github.com/Astrum-Project/AstralCore), some mods may have additionally functionality. 
+[`AstralCore.UI`](https://github.com/Astrum-Project/AstralCore.UI) is the facade for all UI adapters, and a required dependency for some mods.
 
-However, it does not come with a way to interact with it, you will need another mod for that.
+# UI Adapters
+If you made one and want it on the list, join the [matrix](https://matrix.to/#/#astral-astrum:matrix.org) and send a message
 
-## [`AstralRCON`](https://github.com/Astrum-Project/AstralRCON):
+## [`AstralRCON`](https://github.com/Astrum-Project/AstralRCON): (Broken on UI1)
 - Lowest level interface, 
 - Hard to use 
 - Will always support all features.
@@ -15,7 +16,7 @@ However, it does not come with a way to interact with it, you will need another 
 - Only works in desktop
 - Doesn't support all features
 
-## [`AstralUI.Wings`](https://github.com/Astrum-Project/AstralUI.Wings):
+## [`AstralUI.Wings`](https://github.com/Astrum-Project/AstralUI.Wings): (Broken on UI1)
 - Easy to use
 - Works in VR
 - Incredibly slow
