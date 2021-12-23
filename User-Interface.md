@@ -16,7 +16,7 @@ If you made one and want it on the list, join the [matrix](https://matrix.to/#/#
 - Only works in desktop
 - Doesn't support all features
 
-## [`AstralUI.Wings`](https://github.com/Astrum-Project/AstralUI.Wings): (Broken on UI1)
+## [`AstralUI.Wings`](https://github.com/Astrum-Project/AstralUI.Wings):
 - Easy to use
 - Works in VR
 - Incredibly slow
